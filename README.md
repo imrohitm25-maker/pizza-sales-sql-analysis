@@ -74,12 +74,12 @@ This project answers key business questions across four areas:
 1. Open your MySQL client (e.g., MySQL Workbench, DBeaver, or CLI).
 2. Run `PIZZA_DATA.sql` to create the database, tables, and load the data.
    ```sql
-   SOURCE 'https://github.com/imrohitm25-maker/pizza-sales-sql-analysis/blob/main/PIZZA_DATA.sql';
+   SOURCE : https://github.com/imrohitm25-maker/pizza-sales-sql-analysis/blob/main/PIZZA_DATA.sql;
    ```
 3. Run the queries in `PIZZA_BUSINESS_SOLUTIONS.sql` to reproduce the analysis.
    ```sql
    USE pizzahut;
-   SOURCE 'https://github.com/imrohitm25-maker/pizza-sales-sql-analysis/blob/main/PIZZA_BUSINESS_SOLUTIONS.sql';
+   SOURCE : https://github.com/imrohitm25-maker/pizza-sales-sql-analysis/blob/main/PIZZA_BUSINESS_SOLUTIONS.sql;
    ```
 
 ## 📊 Sample Insights
