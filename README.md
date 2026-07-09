@@ -10,8 +10,8 @@ An end-to-end SQL project analyzing sales data for a fictional pizza restaurant 
 
 | File | Description |
 |---|---|
-| `PIZZA_DATA.sql` | Database schema creation and data population (orders, order_details, pizzas, pizza_types) |
-| `PIZZA_BUSINESS_SOLUTIONS.sql` | All analytical queries, organized by business question category |
+| `https://github.com/imrohitm25-maker/pizza-sales-sql-analysis/blob/main/PIZZA_DATA.sql` | Database schema creation and data population (orders, order_details, pizzas, pizza_types) |
+| `https://github.com/imrohitm25-maker/pizza-sales-sql-analysis/blob/main/PIZZA_BUSINESS_SOLUTIONS.sql` | All analytical queries, organized by business question category |
 
 ## 🗄️ Database Schema
 
